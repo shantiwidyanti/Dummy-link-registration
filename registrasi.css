@@ -1,0 +1,84 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Courier New', Courier, monospace;
+    
+}
+
+header {
+    display: flex;
+    /* kalo navbar pisahin pakenya row */
+    flex-direction: row;
+    /* biar dikasih jarak kyk gap gt antar judul dan list */
+    justify-content: space-between;
+    align-items: center;
+    background-color:  #023e8a;
+    padding: 20px;
+}
+
+
+
+
+/* nav ama ul langsung dicss in */
+ nav ul {
+    display: flex;
+    flex-direction: row;
+    /* biar hoem ama regist ada gap dikit */
+    gap: 16px;
+    list-style-type: none;
+}
+
+/* biar titik di list ilang */
+nav a  {
+    text-decoration: none;
+    transition: opacity 0.3s;
+    color: white;
+}
+
+nav a:hover {
+    opacity: 0.7;
+}
+
+.header-meow {
+    color: white;
+}
+
+.forum {
+    
+    background-color: rgb(116, 116, 116);
+    border-color: black;
+    padding: 50px;
+}
+
+.inside-forum {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-evenly;
+    background-color: white;
+    border-color: black;
+    padding: 50px;
+    border-radius: 15px;
+    font-weight: bold;
+}
+
+input[type="text"] {
+    width: 100%;
+
+
+}
+
+input[type="password"] {
+    width: 100%;
+
+
+}
+
+input[type="radio"] {
+    width: 100%;
+
+}
+
+
+
+

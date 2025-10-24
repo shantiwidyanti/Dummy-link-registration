@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="registrasi.css">
+</head>
+<body>
+    <header>
+    <!-- judul samping -->
+    <div class="header-meow">MeowMeme</div>
+    <!-- navbar -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Register.html">Register</a></li>
+        </ul>
+    </nav>
+
+     <!-- penyambung js dan html -->
+  <script src="script.js"></script>
+</header>
+<!-- forum -->
+<main>
+    <section class="forum-grid">
+        <div class="forum">
+            <form id="form">
+            <div class="inside-forum">
+            <h1>Create your MeowMeme Account!!</h1>
+
+
+            <label for="name">username : </label>
+            <input type="text" id="name">
+            <span class="error" id="errorName"></span> <br>
+
+            <label for="email">email: </label>
+            <input type="text" id="email">
+            <span class="error" id="errorEmail"></span> <br>
+
+            <label for="password">password : </label>
+            <input type="password" id="password">
+            <span class="error" id="errorPassword"></span> <br>
+
+            <label for="confirm-password">confirm password : </label>
+            <input type="text" id="confirm-password">
+            <span class="error" id="errorConfirmPassword"></span> <br>
+
+            <label for="Gender">Gender : </label>
+            <input type="radio" name="Gender" value="Female">Female
+            <input type="radio" name="Gender" value="Male">Male
+            <span class="error" id="errorGender"></span> <br>
+
+            <label for="Country">Country : </label>
+            <select id="Country">
+                <option value="">choose country</option>
+                <option value="Indonesia">Indonesia</option>
+                <option value="Amerika">Amerika</option>
+            </select>
+            <span class="error" id="errorGender"></span> <br>
+
+
+            <label>
+            <input type="checkbox" id="agree">
+            I agree to the <a href="terms.html" target="_blank">Terms & Conditions</a>
+            </label>
+            <span class="error" id="erroragree"></span> <br>
+
+            <button type="submit"> submit </button>
+            </form>
+
+            </div>
+        </div>
+
+    </section>
+</main>
+    
+</body>
+</html>
